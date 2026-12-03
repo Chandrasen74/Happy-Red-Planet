@@ -3,7 +3,15 @@
 **Live demo:** https://chandrasen74.github.io/Happy-Red-Planet/  
 **Repository:** https://github.com/Chandrasen74/Happy-Red-Planet
 
+![Demo GIF of Happy-Red-Planet](demo.gif)
+
+<details>
+<summary>Static screenshot</summary>
+
 ![Screenshot of Happy-Red-Planet](screenshot.png)
+
+
+</details>
 
 ## Overview
 `Happy-Red-Planet` is a HTML/CSS project.
